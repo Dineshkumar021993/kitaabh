@@ -1,0 +1,68 @@
+-------------------------------------------------------------------------------
+Test set: examples.ExamplesTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 6.844 s <<< FAILURE! - in examples.ExamplesTest
+testParallel  Time elapsed: 6.832 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+status code was: 503, expected: 200, response time in milliseconds: 642, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-categories/tree, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:10
+status code was: 503, expected: 200, response time in milliseconds: 642, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-categories/check-unique/alias/Primary%2520Cost%2520Category, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:17
+status code was: 503, expected: 200, response time in milliseconds: 641, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-categories/check-unique/name/Primary%2520Cost%2520Category, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:24
+status code was: 503, expected: 200, response time in milliseconds: 642, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-categories/1530001/centers, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:31
+status code was: 503, expected: 200, response time in milliseconds: 642, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-categories, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:37
+status code was: 503, expected: 200, response time in milliseconds: 154, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-categories/1530001, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:44
+status code was: 503, expected: 200, response time in milliseconds: 154, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-categories/0/centers/1500001, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:52
+status code was: 503, expected: 200, response time in milliseconds: 152, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-center-classes, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:58
+status code was: 503, expected: 200, response time in milliseconds: 167, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-center-classes/bare-bones, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:64
+status code was: 503, expected: 200, response time in milliseconds: 128, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-center-classes/90001, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:71
+status code was: 503, expected: 200, response time in milliseconds: 204, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-center-classes/check-unique/name/Home%2520Appliances-721, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:78
+status code was: 503, expected: 200, response time in milliseconds: 196, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-center-classes/grid-tree, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:84
+status code was: 503, expected: 200, response time in milliseconds: 195, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-centers/check-unique/name/AP31CT8359%2520CLA, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:91
+status code was: 503, expected: 200, response time in milliseconds: 184, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-categories/0/cost-centers/tree, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:98
+status code was: 503, expected: 200, response time in milliseconds: 171, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-centers/tree, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:104
+status code was: 503, expected: 200, response time in milliseconds: 104, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-centers, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:110
+status code was: 503, expected: 200, response time in milliseconds: 111, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/cost-centers/check-unique/alias/Admin, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:117
+status code was: 503, expected: 200, response time in milliseconds: 102, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/vouchers/GetVouchersList/2021-04-01/2022-03-31/Sales?fromDate=2021-04-01&toDate=2022-03-31&natureType=Sales, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:126
+status code was: 503, expected: 200, response time in milliseconds: 91, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/vouchers/Payment/12048565, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:134
+status code was: 503, expected: 200, response time in milliseconds: 140, url: https://devapi.finsights.biz/finsightsorgandmastersmanagementapi/v1/vouchers/ledgerMailingDetails/30933, response: 
+no healthy upstream
+classpath:examples/users/RunParallelTests.feature:141 ==> expected: <0> but was: <20>
+	at examples.ExamplesTest.testParallel(ExamplesTest.java:24)
+

@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"pool-1-thread-1","id":1},{"content":"pool-1-thread-2","id":2},{"content":"pool-1-thread-3","id":3},{"content":"pool-1-thread-4","id":4},{"content":"pool-1-thread-5","id":5}];
+var items = [{"id":1,"group":1,"content":"examples\/users\/RunParallelTests[1:6]","start":1693304878249,"end":1693304883722,"title":"examples\/users\/RunParallelTests[1:6] 15:57:58.249-15:58:03.722 CostCategoryTree","className":"failed"},{"id":2,"group":2,"content":"examples\/users\/RunParallelTests[2:12]","start":1693304878249,"end":1693304882869,"title":"examples\/users\/RunParallelTests[2:12] 15:57:58.249-15:58:02.869 CostCategoriesCheckUniqueAlias"},{"id":3,"group":3,"content":"examples\/users\/RunParallelTests[3:19]","start":1693304878249,"end":1693304883722,"title":"examples\/users\/RunParallelTests[3:19] 15:57:58.249-15:58:03.722 CostCategoriesCheckUniqueName"},{"id":4,"group":4,"content":"examples\/users\/RunParallelTests[4:26]","start":1693304878249,"end":1693304883703,"title":"examples\/users\/RunParallelTests[4:26] 15:57:58.249-15:58:03.703 GetCentersByCostCategoriesByOrgIdByCateGoryId"},{"id":5,"group":5,"content":"examples\/users\/RunParallelTests[5:33]","start":1693304878249,"end":1693304883703,"title":"examples\/users\/RunParallelTests[5:33] 15:57:58.249-15:58:03.703 GetCostCategories"},{"id":6,"group":2,"content":"examples\/users\/RunParallelTests[6:39]","start":1693304882886,"end":1693304883703,"title":"examples\/users\/RunParallelTests[6:39] 15:58:02.886-15:58:03.703 GetCostCatogoriesByCategoryId"},{"id":7,"group":2,"content":"examples\/users\/RunParallelTests[7:46]","start":1693304883711,"end":1693304884503,"title":"examples\/users\/RunParallelTests[7:46] 15:58:03.711-15:58:04.503 GetCostCategoryCentesByOrgIdCategoryIdCenterId"},{"id":8,"group":5,"content":"examples\/users\/RunParallelTests[8:54]","start":1693304883711,"end":1693304887682,"title":"examples\/users\/RunParallelTests[8:54] 15:58:03.711-15:58:07.682 GetCostCenterClassesByOrgId"},{"id":9,"group":4,"content":"examples\/users\/RunParallelTests[9:60]","start":1693304883711,"end":1693304883846,"title":"examples\/users\/RunParallelTests[9:60] 15:58:03.711-15:58:03.846 GetCostCenterClassesBareBones"},{"id":10,"group":1,"content":"examples\/users\/RunParallelTests[10:66]","start":1693304883723,"end":1693304887309,"title":"examples\/users\/RunParallelTests[10:66] 15:58:03.723-15:58:07.309 GetCostCenterClassesByCostCenterClassId"},{"id":11,"group":3,"content":"examples\/users\/RunParallelTests[11:73]","start":1693304883723,"end":1693304883886,"title":"examples\/users\/RunParallelTests[11:73] 15:58:03.723-15:58:03.886 GetCostCenterClassesCheckUniquenameByCostCenterClassName"},{"id":12,"group":4,"content":"examples\/users\/RunParallelTests[12:80]","start":1693304883858,"end":1693304887682,"title":"examples\/users\/RunParallelTests[12:80] 15:58:03.858-15:58:07.682 GetCostCenterClassesGridTree"},{"id":13,"group":3,"content":"examples\/users\/RunParallelTests[13:86]","start":1693304883894,"end":1693304892396,"title":"examples\/users\/RunParallelTests[13:86] 15:58:03.894-15:58:12.396 GetCostCentresCheckUniqueNameByCostCenterName"},{"id":14,"group":2,"content":"examples\/users\/RunParallelTests[14:93]","start":1693304884504,"end":1693304888813,"title":"examples\/users\/RunParallelTests[14:93] 15:58:04.504-15:58:08.813 GetCostCentersTreeByCategoryId"},{"id":15,"group":1,"content":"examples\/users\/RunParallelTests[15:100]","start":1693304887310,"end":1693304891736,"title":"examples\/users\/RunParallelTests[15:100] 15:58:07.310-15:58:11.736 GetCostCentersTreeByOrgId"},{"id":16,"group":4,"content":"examples\/users\/RunParallelTests[16:106]","start":1693304887683,"end":1693304892145,"title":"examples\/users\/RunParallelTests[16:106] 15:58:07.683-15:58:12.145 GetCostCentersByOrgId"},{"id":17,"group":5,"content":"examples\/users\/RunParallelTests[17:112]","start":1693304887683,"end":1693304892129,"title":"examples\/users\/RunParallelTests[17:112] 15:58:07.683-15:58:12.129 GetCostCentresCheckUniqueByCostCenterAlias"},{"id":18,"group":2,"content":"examples\/users\/RunParallelTests[18:119]","start":1693304888816,"end":1693304907173,"title":"examples\/users\/RunParallelTests[18:119] 15:58:08.816-15:58:27.173 GetSalesVouchersWithOrgId"},{"id":19,"group":1,"content":"examples\/users\/RunParallelTests[19:128]","start":1693304891737,"end":1693304893313,"title":"examples\/users\/RunParallelTests[19:128] 15:58:11.737-15:58:13.313 GetVoucherInfoByOrgIdVoucherTypeVoucherId"},{"id":20,"group":5,"content":"examples\/users\/RunParallelTests[20:136]","start":1693304892146,"end":1693304894592,"title":"examples\/users\/RunParallelTests[20:136] 15:58:12.146-15:58:14.592 GetVouchersLedgerMailingDetailsbyId"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

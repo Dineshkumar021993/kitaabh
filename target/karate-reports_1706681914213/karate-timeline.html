@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[1:6]","start":1703162358024,"end":1703162367067,"title":"src\/test\/java\/examples\/users\/RunParallelTests[1:6] 18:09:18.024-18:09:27.067 CostCategoryTree"},{"id":2,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[2:12]","start":1703162367074,"end":1703162377216,"title":"src\/test\/java\/examples\/users\/RunParallelTests[2:12] 18:09:27.074-18:09:37.216 CostCategoriesCheckUniqueAlias"},{"id":3,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[3:19]","start":1703162377221,"end":1703162387024,"title":"src\/test\/java\/examples\/users\/RunParallelTests[3:19] 18:09:37.221-18:09:47.024 CostCategoriesCheckUniqueName"},{"id":4,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[4:26]","start":1703162387028,"end":1703162398935,"title":"src\/test\/java\/examples\/users\/RunParallelTests[4:26] 18:09:47.028-18:09:58.935 GetCentersByCostCategoriesByOrgIdByCateGoryId"},{"id":5,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[5:33]","start":1703162398943,"end":1703162409021,"title":"src\/test\/java\/examples\/users\/RunParallelTests[5:33] 18:09:58.943-18:10:09.021 GetCostCategories"},{"id":6,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[6:39]","start":1703162409026,"end":1703162419151,"title":"src\/test\/java\/examples\/users\/RunParallelTests[6:39] 18:10:09.026-18:10:19.151 GetCostCatogoriesByCategoryId"},{"id":7,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[7:46]","start":1703162419155,"end":1703162431036,"title":"src\/test\/java\/examples\/users\/RunParallelTests[7:46] 18:10:19.155-18:10:31.036 GetCostCategoryCentesByOrgIdCategoryIdCenterId"},{"id":8,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[8:54]","start":1703162431039,"end":1703162443033,"title":"src\/test\/java\/examples\/users\/RunParallelTests[8:54] 18:10:31.039-18:10:43.033 GetCostCenterClassesByOrgId"},{"id":9,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[9:60]","start":1703162443040,"end":1703162454872,"title":"src\/test\/java\/examples\/users\/RunParallelTests[9:60] 18:10:43.040-18:10:54.872 GetCostCenterClassesBareBones"},{"id":10,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[10:66]","start":1703162454876,"end":1703162467023,"title":"src\/test\/java\/examples\/users\/RunParallelTests[10:66] 18:10:54.876-18:11:07.023 GetCostCenterClassesByCostCenterClassId"},{"id":11,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[11:73]","start":1703162467026,"end":1703162477675,"title":"src\/test\/java\/examples\/users\/RunParallelTests[11:73] 18:11:07.026-18:11:17.675 GetCostCenterClassesCheckUniquenameByCostCenterClassName"},{"id":12,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[12:80]","start":1703162477678,"end":1703162489038,"title":"src\/test\/java\/examples\/users\/RunParallelTests[12:80] 18:11:17.678-18:11:29.038 GetCostCenterClassesGridTree"},{"id":13,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[13:86]","start":1703162489041,"end":1703162499163,"title":"src\/test\/java\/examples\/users\/RunParallelTests[13:86] 18:11:29.041-18:11:39.163 GetCostCentresCheckUniqueNameByCostCenterName"},{"id":14,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[14:93]","start":1703162499170,"end":1703162510828,"title":"src\/test\/java\/examples\/users\/RunParallelTests[14:93] 18:11:39.170-18:11:50.828 GetCostCentersTreeByCategoryId"},{"id":15,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[15:100]","start":1703162510833,"end":1703162520978,"title":"src\/test\/java\/examples\/users\/RunParallelTests[15:100] 18:11:50.833-18:12:00.978 GetCostCentersTreeByOrgId"},{"id":16,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[16:106]","start":1703162520984,"end":1703162531142,"title":"src\/test\/java\/examples\/users\/RunParallelTests[16:106] 18:12:00.984-18:12:11.142 GetCostCentersByOrgId"},{"id":17,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[17:112]","start":1703162531147,"end":1703162541302,"title":"src\/test\/java\/examples\/users\/RunParallelTests[17:112] 18:12:11.147-18:12:21.302 GetCostCentresCheckUniqueByCostCenterAlias"},{"id":18,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[18:119]","start":1703162541306,"end":1703162551029,"title":"src\/test\/java\/examples\/users\/RunParallelTests[18:119] 18:12:21.306-18:12:31.029 GetSalesVouchersWithOrgId"},{"id":19,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[19:128]","start":1703162551036,"end":1703162551188,"title":"src\/test\/java\/examples\/users\/RunParallelTests[19:128] 18:12:31.036-18:12:31.188 GetVoucherInfoByOrgIdVoucherTypeVoucherId","className":"failed"},{"id":20,"group":1,"content":"src\/test\/java\/examples\/users\/RunParallelTests[20:136]","start":1703162551193,"end":1703162551328,"title":"src\/test\/java\/examples\/users\/RunParallelTests[20:136] 18:12:31.193-18:12:31.328 GetVouchersLedgerMailingDetailsbyId","className":"failed"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>
